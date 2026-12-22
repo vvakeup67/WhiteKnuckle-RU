@@ -1,0 +1,11 @@
+[Info   :Local UI check] render ENTER PASSCODE TO UNLOCK => ВВЕДИТЕ КОД size (58.59, 11.25, 0.00) in (204.14, 14.00) overflow False material RU m3x6-Sector
+[Info   :Local UI check] render SUBMIT => ВВОД size (34.00, 13.00, 0.00) in (64.43, 25.55) overflow False material RU ChicagoFLF-Sector
+[Info   :Local UI check] render Extra Vendor => Второй автомат size (62.45, 10.00, 0.00) in (96.00, 23.97) overflow False material RU m3x6-Sector
+[Info   :Local UI check] render Item Locker 01 => Шкафчик 01 size (43.94, 12.66, 0.00) in (96.00, 23.97) overflow False material RU m3x6-Sector
+[Info   :Local UI check] render Item Recycler => Утилизатор size (44.19, 10.00, 0.00) in (96.00, 23.97) overflow False material RU m3x6-Sector
+[Info   :Local UI check] render T3 Vendor Install => Автомат ур. 3 size (55.78, 12.66, 0.00) in (96.00, 23.97) overflow False material RU m3x6-Sector
+[Info   :Local UI check] render Ration Vendor (Upgrade) => Пайкомат + size (44.36, 12.66, 0.00) in (96.00, 23.97) overflow False material RU m3x6-Sector
+[Info   :Local UI check] render del => <size=72%>Уд.</size> size (9.95, 10.25, 0.00) in (24.30, 11.97) overflow False material RU m3x6-Sector
+[Info   :Local UI check] render SUBMIT => ВВОД size (34.00, 13.00, 0.00) in (64.43, 25.55) overflow False material RU ChicagoFLF-Sector
+[Info   :Local UI check] render SUBMIT => ВВОД size (34.00, 13.00, 0.00) in (64.43, 25.55) overflow False material RU ChicagoFLF-Sector
+[Info   :Local UI check] render del => <size=72%>Уд.</size> size (9.95, 10.25, 0.00) in (24.30, 11.97) overflow False material RU m3x6-Sector
